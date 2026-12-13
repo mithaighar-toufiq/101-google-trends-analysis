@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#101 Google Trends Analysis</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="48" height="48" viewBox="0 0 48 48"><circle cx="20" cy="20" r="12" fill="none" stroke="#1a73e8" stroke-width="4"/><line x1="29" y1="29" x2="42" y2="42" stroke="#e8710a" stroke-width="5" stroke-linecap="round"/><polyline points="13,24 18,17 22,20 27,13" fill="none" stroke="#188038" stroke-width="3"/></svg>
+<div><div class="tag">#101 &middot; Intermediate</div><h1>Google Trends Analysis</h1></div><span class="badge">SAMPLE DATASET — NOT REAL GOOGLE DATA</span></header>
+<main>
+<section class="card"><h2>Compare search terms (embedded sample data, 24 months)</h2>
+<p>Available sample terms — click to add/remove (max 4):</p><div id="chips"></div>
+<div class="row" style="margin-top:12px"><input id="term" placeholder="Or type a sample term, e.g. cricket"><button id="addBtn">Add term</button>
+<select id="range"><option value="24">Last 24 months</option><option value="12">Last 12 months</option><option value="6">Last 6 months</option></select>
+<button id="clearBtn" class="ghost">Clear all</button></div>
+<p class="err" id="err"></p><canvas id="chart" width="920" height="320"></canvas><div id="legend"></div></section>
+<section class="card"><h2>Computed insights</h2><div id="insights"><p class="empty">Select at least one term to see insights.</p></div>
+<h2 style="margin-top:16px">Statistics</h2><div id="stats"><p class="empty">No terms selected.</p></div></section>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
